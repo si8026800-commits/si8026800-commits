@@ -4,7 +4,7 @@
 
 ---
 
-## ✍️ Contact
+## ✉️ Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/si8026800-commits)
 
@@ -12,7 +12,9 @@
 
 ## 💻 개발 프로그램
 
-<img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,vscode" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,vscode" height="60" />
+</p>
 
 ---
 
@@ -21,6 +23,14 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ps,figma,pr" height="60" />
   <img src="https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/substance-3d-stager-64.svg" height="60" />
+</p>
+
+---
+
+## 📁 저장소 및 협업
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github,notion,discord" height="60" />
 </p>
 
 
