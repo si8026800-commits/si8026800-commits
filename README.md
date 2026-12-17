@@ -18,5 +18,7 @@
 
 ## ✦ | My Tech Stack(Studying).
 
-![My Skills](https://skillicons.dev/icons?i=java,flutter,html,css,js,python,ps,figma)
+![Tech Stack](https://skillicons.dev/icons?i=java,flutter,html,css,js,python,ps,figma)
 
+![Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro_2027-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![Substance 3D Stager](https://img.shields.io/badge/Adobe_Substance_3D_Stager-FF6B35?style=for-the-badge&logo=adobe&logoColor=white)
