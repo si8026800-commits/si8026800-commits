@@ -4,9 +4,13 @@
 
 ---
 
-## ✉️ Contact
+## ✍️ Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/si8026800-commits)
+<p align="left">
+  <a href="https://github.com/si8026800-commits">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -32,6 +36,7 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=github,notion,discord" height="60" />
 </p>
+
 
 
 
