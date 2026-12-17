@@ -7,7 +7,7 @@
 ## Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,vscode" height="60" />
+  <img src="https://skillicons.dev/icons?i=java,mysql,html,css,js,flutter,python,vscode" height="60" />
 </p>
 
 ---
