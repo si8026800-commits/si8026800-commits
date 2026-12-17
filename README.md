@@ -18,8 +18,12 @@
 
 ## 🎨 디자인 프로그램
 
-<img src="https://skillicons.dev/icons?i=ps,figma,pr" />
-<img src="https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/substance-3d-stager-64.svg" width="48" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ps,figma,pr" height="60" />
+  <img src="https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/substance-3d-stager-64.svg" height="60" />
+</p>
+
+
 
 ---
 
