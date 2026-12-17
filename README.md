@@ -12,13 +12,13 @@
 
 ## ✦ | My Platform.
 
-[![My Skills](https://skillicons.dev/icons?i=github,vscode,figma)](https://github.com/si8026800-commits)
+<img src="https://skillicons.dev/icons?i=github,discord,notion,vscode,vercel,supabase" />
 
 ---
 
 ## ✦ | My Tech Stack(Studying).
 
-![Tech Stack](https://skillicons.dev/icons?i=java,flutter,html,css,js,python,ps,figma)
+<img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,ps,figma,pr" />
 
-![Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro_2027-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
-![Substance 3D Stager](https://img.shields.io/badge/Adobe_Substance_3D_Stager-FF6B35?style=for-the-badge&logo=adobe&logoColor=white)
+<img src="https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/substance-3d-stager-64.svg" width="48" />
+
