@@ -4,7 +4,7 @@
 
 ---
 
-## 💻 Development
+## Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,vscode" height="60" />
@@ -12,7 +12,7 @@
 
 ---
 
-## 🎨 Design
+## Design
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ps,ai,figma,pr" height="60" />
@@ -21,7 +21,7 @@
 
 ---
 
-## 📁 Repositories & Collaboration
+## Repositories & Collaboration
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=github,notion,discord" height="60" />
