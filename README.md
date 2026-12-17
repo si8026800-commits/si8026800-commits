@@ -10,15 +10,20 @@
 
 ---
 
-## ✦ | My Platform.
+## 💻 개발 프로그램
 
-<img src="https://skillicons.dev/icons?i=github,discord,notion,vscode,vercel,supabase" />
+<img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,vscode" />
 
 ---
 
-## ✦ | My Tech Stack(Studying).
+## 🎨 디자인 프로그램
 
-<img src="https://skillicons.dev/icons?i=java,flutter,html,css,js,python,ps,figma,pr" />
-
+<img src="https://skillicons.dev/icons?i=ps,figma,pr" />
 <img src="https://main--cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/substance-3d-stager-64.svg" width="48" />
+
+---
+
+## 📁 저장소 및 협업
+
+<img src="https://skillicons.dev/icons?i=github,notion,discord" />
 
